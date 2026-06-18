@@ -1,0 +1,9 @@
+{
+  "portalTitle": "Secure Live Intake Assignment ➔",
+  "intakeHeader": "1. Patient Intake Portal",
+  "nameLabel": "Full Patient Name",
+  "symptomLabel": "Analyze Active Symptom Track",
+  "doctorLabel": "Select Routed Specialist",
+  "noTokenWarning": "⚠️ No active tracking token registered yet.",
+  "geoHeader": "📍 Proximity-Sorted Medical Facilities"
+}

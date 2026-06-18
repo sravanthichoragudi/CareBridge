@@ -1,0 +1,7 @@
+[
+  { "hospitalId": "HOSP_PVPSIT", "name": "PVPSIT Campus Triage Clinic", "address": "Kanuru, Vijayawada - 520007", "location": { "type": "Point", "coordinates": [80.6942, 16.4877] } },
+  { "hospitalId": "HOSP_BENZ", "name": "Care & Cure Medical Center", "address": "Near Benz Circle, MG Road, Vijayawada", "location": { "type": "Point", "coordinates": [80.6442, 16.5010] } },
+  { "hospitalId": "HOSP_GOVT", "name": "Vijayawada Central General Hospital", "address": "Hanumanpet, Vijayawada", "location": { "type": "Point", "coordinates": [80.6238, 16.5145] } },
+  { "hospitalId": "HOSP_GIRI", "name": "Giri Road Community Health Hub", "address": "Suryaraopeta, Vijayawada", "location": { "type": "Point", "coordinates": [80.6550, 16.5102] } },
+  { "hospitalId": "HOSP_RURAL", "name": "Poranki Rural Wellness Outpost", "address": "Bandar Road, Poranki", "location": { "type": "Point", "coordinates": [80.7230, 16.4725] } }
+]

@@ -1,0 +1,8 @@
+[
+  { "doctorId": "DR_ANAND", "hospitalId": "HOSP_PVPSIT", "name": "Dr. Anand Kumar", "specialty": "General Medicine", "currentToken": 0, "totalWaiting": 3, "avgTime": 10, "diseasesHandled": ["DIS_FEVER", "DIS_COUGH"] },
+  { "doctorId": "DR_KIRAN", "hospitalId": "HOSP_PVPSIT", "name": "Dr. Lakshmi Kiran", "specialty": "Cardiology", "currentToken": 0, "totalWaiting": 5, "avgTime": 15, "diseasesHandled": ["DIS_HEART_PALP", "DIS_CHEST_PAIN"] },
+  { "doctorId": "DR_SARATH", "hospitalId": "HOSP_BENZ", "name": "Dr. Sarath Babu", "specialty": "Pulmonology", "currentToken": 4, "totalWaiting": 2, "avgTime": 12, "diseasesHandled": ["DIS_ASTHMA", "DIS_COUGH"] },
+  { "doctorId": "DR_RAMESH", "hospitalId": "HOSP_BENZ", "name": "Dr. P. Ramesh", "specialty": "General Medicine", "currentToken": 0, "totalWaiting": 1, "avgTime": 8, "diseasesHandled": ["DIS_FEVER"] },
+  { "doctorId": "DR_PRIYA", "hospitalId": "HOSP_GOVT", "name": "Dr. Priya Sharma", "specialty": "Neurology", "currentToken": 7, "totalWaiting": 4, "avgTime": 20, "diseasesHandled": ["DIS_MIGRAINE"] },
+  { "doctorId": "DR_SURESH", "hospitalId": "HOSP_GOVT", "name": "Dr. K. Suresh", "specialty": "Cardiology", "currentToken": 3, "totalWaiting": 6, "avgTime": 12, "diseasesHandled": ["DIS_HEART_PALP", "DIS_CHEST_PAIN"] }
+]
